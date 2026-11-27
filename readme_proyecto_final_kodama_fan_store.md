@@ -144,15 +144,15 @@ Si derivás a humano o hay falta de información confirmada, poné derivar_human
 
 ### Capturas de ejecución
 * **Canvas completo del workflow en n8n:**  
-  ![Canvas del workflow](capturas/01-canvas-workflow-completo.png)
+  ![Canvas del workflow]
 * **Ingesta y recuperación de contexto en Simple Vector Store (RAG):**  
-  ![Recuperación RAG](capturas/02-ingesta-rag-vector-store.png)
+  ![Recuperación RAG]
 * **Ejecución exitosa de consulta sobre menú/especiales con salida estructurada:**  
-  ![Ejecución consulta menú](capturas/03-ejecucion-consulta-menu-rag.png)
+  ![Ejecución consulta menú]
 * **Derivación humana y registro automático en Google Sheets (`Kodama_Derivaciones`):**  
-  ![Derivación en Google Sheets](capturas/04-derivacion-humana-google-sheets.png)
+  ![Derivación en Google Sheets]
 * **Prueba de contingencia ante almacenamiento vectorial vacío:**  
-  ![Prueba vector store vacío](capturas/05-prueba-vector-store-vacio.png)
+  ![Prueba vector store vacío]
 
 ---
 
